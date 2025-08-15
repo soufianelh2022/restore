@@ -1,6 +1,6 @@
 {
   "ads": {
-    "adNetwork": "applovin",
+    "adNetwork": "yandex",
     "applovinopen":"4d58fddcaa6db5c1",
     "yandex_banner": "demo-banner-yandex",
     "yandex_native": "demo-native-app-yandex",
@@ -14,23 +14,23 @@
   "flag": "https://cont.ws/uploads/pic/2019/12/kisspng-flag-of-england-flag-of-the-united.png",
   "language": "English",
   "moreApps": [
-    {
-      "image": "https://play-lh.googleusercontent.com/Nc1GlqOyKQ3H9drEleDNxEvsnNQ2Ao73D3RXe2e6kSysBLEEFJsZ83LptdolCvTt8A=s48-rw",
+   {
+      "image": "https://picsum.photos/100/100?random=2",
       "title": "Top Eleven Manager de Football",
       "appLink": "https://play.google.com/store/apps/details?id=eu.nordeus.topeleven.android&pcampaignid=merch_published_cluster_promotion_battlestar_browse_all_games"
     },
     {
-      "image": "https://play-lh.googleusercontent.com/9KAPlokfzeEFb34Mwm7juoiC5-yjpf4JlRLguuAgn5fV7JcTECwJnu6guLxbaZBWDA=s48-rw",
+      "image": "https://picsum.photos/100/100?random=3",
       "title": "Township",
       "appLink": "https://play.google.com/store/apps/details?id=com.playrix.township&pcampaignid=merch_published_cluster_promotion_battlestar_browse_all_games"
     },
     {
-      "image": "https://play-lh.googleusercontent.com/yivsqYGJe6zkO6OuWA9O6JBnaJgL1JDyHGU8tK9FCksHoyEj1wlUZLF5iso_NFXmH7ca=s48-rw",
+      "image": "https://picsum.photos/100/100?random=4",
       "title": "Cubes Empire Champions",
       "appLink": "https://play.google.com/store/apps/details?id=com.champion.cubes&pcampaignid=merch_published_cluster_promotion_battlestar_browse_all_games"
     },
     {
-      "image": "https://play-lh.googleusercontent.com/dYJPQPHQJUW-cpfwxJA8DpDKDb9waWt8cdxegiFgYNQiRdAf7L1Wg6X-FUuBOMwQBA=s48-rw",
+      "image": "https://picsum.photos/100/100?random=5",
       "title": "Domination d'Empire",
       "appLink": "https://play.google.com/store/apps/details?id=skydragon.ylempire&pcampaignid=merch_published_cluster_promotion_battlestar_browse_all_games"
     }
@@ -38,9 +38,9 @@
   "categories": [
     {
        "items": [
-        {
+         {
           "size": "2.8 MB",
-          "image": "https://i.ytimg.com/vi/mPYLXgcywlE/maxresdefault.jpg",
+          "image": "https://picsum.photos/400/200?random=6",
           "title": "Weapons & Combat",
           "lastUpdated": "2024-05-15",
           "isrecommended": true,
@@ -48,83 +48,83 @@
         },
         {
           "size": "1.5 MB",
-          "image": "https://i.ytimg.com/vi/Q2OSqRp-pXI/maxresdefault.jpg",
-          "title": "Playermodels & NPCs",
+          "image": "https://picsum.photos/400/200?random=7",
+          "title": " NPCs",
           "lastUpdated": "2025-13-50",
           "isrecommended": false,
           "type": "locked"
         },
         {
           "size": "4.2 MB",
-          "image": "https://i.ytimg.com/vi/8DJ6LDKdzNw/maxresdefault.jpg",
-          "title": " Maps RP / Sandbox / Horror",
+          "image": "https://picsum.photos/400/200?random=8",
+          "title": " Maps Sandbox ",
           "lastUpdated": "2024-03-20",
           "isrecommended": true,
           "type": "premium"
         }
       ],
-      "categoryImage": "https://gamestracker.org/_ld/229/74566305.jpg",
-      "categoryTitle": "Creepy Nextbot NPCs Pack"
+      "categoryImage": "https://picsum.photos/400/200?random=9",
+      "categoryTitle": " NPCs Pack"
     },
     {
       "items": [
-        {
+       {
           "size": "1.2 MB",
-          "image": "https://vignette.wikia.nocookie.net/gma/images/7/75/Toolgun.jpg/revision/latest?cb=20200511152421&path-prefix=ru",
-          "title": "Maps RP / Sandbox / Horror",
+          "image": "https://picsum.photos/400/200?random=10",
+          "title": "Maps RP r",
           "lastUpdated": "2024-03-18",
           "isrecommended": true,
           "type": "normal"
         },
         {
           "size": "0.8 MB",
-          "image": "https://i.ytimg.com/vi/OySGxpGB_Nk/maxresdefault.jpg?7857057827",
-          "title": "gm_fork",
+          "image": "https://picsum.photos/400/200?random=11",
+          "title": "gfork",
           "lastUpdated": "2024-03-12",
           "isrecommended": false,
           "type": "normal"
         },
         {
           "size": "1.0 MB",
-          "image": "https://i.ytimg.com/vi/0eXvA2hd4W8/maxresdefault.jpg",
-          "title": "SCars Slim",
+          "image": "https://picsum.photos/400/200?random=12",
+          "title": "SCarsim",
           "lastUpdated": "2024-03-22",
           "isrecommended": true,
           "type": "normal"
         }
       ],
-      "categoryImage": "https://i.ytimg.com/vi/gcbOl7Eb-78/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGFkgZSgyMA8=&amp;rs=AOn4CLD_rCWqRSlwQz7VAFw1k3dQ6TkVPA",
-      "categoryTitle": "gm_construct_13"
+      "categoryImage": "https://picsum.photos/400/200?random=13",
+      "categoryTitle": "gm_const3"
     },
     {
       "items": [
         {
           "size": "3.5 MB",
-          "image": "https://i.ytimg.com/vi/Sxie8ssYB2g/maxresdefault.jpg",
-          "title": " Fun & Meme Mods",
+          "image": "https://picsum.photos/400/200?random=14",
+          "title": "  Meme Mods",
           "lastUpdated": "2024-03-25",
           "isrecommended": true,
           "type": "normal"
         },
         {
           "size": "5.2 MB",
-          "image": "https://www.digiseller.ru/preview/467960/p1_2202640_8ea7dbeb.jpg",
-          "title": "Talking Ben SWEP",
+          "image": "https://picsum.photos/400/200?random=15",
+          "title": "Talking  SWEP",
           "lastUpdated": "2024-03-19",
           "isrecommended": false,
           "type": "normal"
         },
         {
           "size": "2.1 MB",
-          "image": "https://i.ytimg.com/vi/y7302AQ835k/maxresdefault.jpg",
-          "title": "DrGBase Nextbots e.g. Obunga, Shrek",
+          "image": "https://picsum.photos/400/200?random=16",
+          "title": "DrGBase Obunga, Shrek",
           "lastUpdated": "2024-03-21",
           "isrecommended": true,
           "type": "normal"
         }
       ],
-      "categoryImage": "https://i.ytimg.com/vi/iM9PH__nC6A/mqdefault.jpg",
-      "categoryTitle": "Shaggy Ultra Instinct NPC"
+      "categoryImage": "https://picsum.photos/400/200?random=17",
+      "categoryTitle": "Shaggy inct NPC"
     }
   ],
   "featuredApp": {
@@ -177,7 +177,7 @@
     "send_feedback": "Send us a feedback",
     "settings_text": "Settings",
     "watch_ad_text": "Watch ad",
-    "welcome_title": "Welcome to Mod For Garrys' Mod",
+    "welcome_title": "Welcome to Restore ",
     "chooseLanguage": "Choose language",
     "daily_congrats": "Congratulations!",
     "downloads_left": "download left",
@@ -209,8 +209,8 @@
     "success_download_sub": "We are working hard for better user experience, if you love us, please rate 5 stars",
     "download_success_title": "Download successful",
     "get_more_downloads_sub": "Watch an ad to get 1 more download",
-    "installation_error_msg": "Garrys' Mod is not installed on your device.",
-    "installation_error_sub": "Garrys' Mod is not installed on your device.",
+    "installation_error_msg": "Restore is not installed on your device.",
+    "installation_error_sub": "Restore is not installed on your device.",
     "installation_error_title": "Installation error",
     "installation_success_sub": "The Mod was installed successfully"
   },
