@@ -1,15 +1,15 @@
 {
   "ads": {
     "adNetwork": "applovin",
-    "applovinopen":"4d58fddcaa6db5c1",
+    "applovinopen":"94619f35dcc4bb37",
     "yandex_banner": "R-M-16786454-1",
     "yandex_native": "R-M-16786454-2",
-    "applovin_banner": "2c9ca5599a81bea4",
-    "applovin_native": "f1659898c3c39960",
+    "applovin_banner": "073ff25a1a16dc70",
+    "applovin_native": "b58f034dde02e7c2",
     "yandex_rewarded": "R-M-16786454-4",
-    "applovin_rewarded": "2fb36b0f2923dc54",
+    "applovin_rewarded": "d36cf1a122c4367c",
     "yandex_interstitial": "R-M-16786454-3",
-    "applovin_interstitial": "0229ecebd546c40d"
+    "applovin_interstitial": "1618009aa1847d55"
   },
   "flag": "https://cont.ws/uploads/pic/2019/12/kisspng-flag-of-england-flag-of-the-united.png",
   "language": "English",
